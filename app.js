@@ -8,14 +8,15 @@
 
   // ---- sarlavha
   document.title = `${M.cafe.name || 'Menyu'} — Menyu`;
-  $('#cafeName').textContent = M.cafe.name || 'Menyu';
+  if (M.cafe.logo) $('#cafeName').innerHTML = `<img class="logo" src="${esc(M.cafe.logo)}" alt="${esc(M.cafe.name || 'Menyu')}">`;
+  else $('#cafeName').textContent = M.cafe.name || 'Menyu';
   $('#tagline').textContent = M.cafe.tagline || '';
   const pills = [];
   if (table) pills.push(`<div class="table-pill"><span class="dot"></span> Stol №${esc(table)}</div>`);
   if (M.cafe.wifi) pills.push(`<div class="table-pill">📶 Wi-Fi: ${esc(M.cafe.wifi)}</div>`);
   if (M.cafe.phone) pills.push(`<a class="table-pill" href="tel:${esc(M.cafe.phone.replace(/\s/g, ''))}">📞 ${esc(M.cafe.phone)}</a>`);
   $('#pills').innerHTML = pills.join('');
-  $('#footNote').innerHTML = `${esc(M.cafe.name || '')} · Buyurtma berish uchun ofitsiantni chaqiring 🙋`;
+  $('#footNote').innerHTML = `${esc(M.cafe.name || '')} · ${esc(M.cafe.note || 'Buyurtma berish uchun ofitsiantni chaqiring 🙋')}`;
 
   // ---- menyu
   let query = '';

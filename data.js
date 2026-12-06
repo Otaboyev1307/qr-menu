@@ -1,161 +1,527 @@
 // Menyu ma'lumotlari. Google Sheets ulangan bo'lsa (sheet), menyu o'sha jadvaldan olinadi; bu yerdagi taomlar zaxira.
 window.MENU = {
   "cafe": {
-    "name": "Choyxona Navro'z",
-    "tagline": "Mazali taomlar, iliq muhit",
-    "phone": "",
+    "name": "BE BACK",
+    "logo": "logo.png",
+    "tagline": "Fast food",
+    "note": "Yetkazib berish xizmati: 95 198 17 17",
+    "phone": "+998 95 198 17 17",
     "wifi": ""
   },
   "categories": [
     {
-      "name": "Taomlar",
-      "icon": "🍲",
+      "name": "Burgerlar",
+      "icon": "🍔",
       "items": [
         {
-          "name": "Osh (to'y oshi)",
-          "desc": "Devzira guruch, qo'y go'shti, sariq sabzi, no'xat va bedana tuxumi",
-          "price": 45000,
-          "emoji": "🍛",
-          "weight": "400 g",
-          "popular": true,
-          "available": true,
-          "image": ""
-        },
-        {
-          "name": "Lag'mon",
-          "desc": "Qo'lda cho'zilgan xamir, mol go'shti va sabzavotli sous",
-          "price": 38000,
-          "emoji": "🍜",
-          "weight": "450 g",
-          "popular": true,
-          "available": true,
-          "image": ""
-        },
-        {
-          "name": "Manti",
-          "desc": "Qo'y go'shti va piyozli bug'da pishgan manti, qatiq bilan",
-          "price": 35000,
-          "emoji": "🥟",
-          "weight": "5 dona",
-          "popular": false,
-          "available": true,
-          "image": ""
-        },
-        {
-          "name": "Shashlik (qo'y)",
-          "desc": "Ko'mirda pishirilgan yumshoq qo'y go'shti, piyoz va ko'kat bilan",
-          "price": 28000,
-          "emoji": "🍢",
-          "weight": "1 six",
-          "popular": true,
-          "available": true,
-          "image": ""
-        },
-        {
-          "name": "Qozon kabob",
-          "desc": "Qozonda qovurilgan go'sht va kartoshka, ziravorlar bilan",
-          "price": 55000,
-          "emoji": "🥘",
-          "weight": "500 g",
-          "popular": false,
-          "available": false,
-          "image": ""
-        },
-        {
-          "name": "Shurva",
-          "desc": "Qo'y go'shtidan tayyorlangan quyuq sho'rva, sabzavotlar bilan",
+          "name": "Gamburger",
+          "desc": "",
           "price": 30000,
-          "emoji": "🍲",
-          "weight": "400 ml",
-          "popular": false,
+          "emoji": "🍔",
+          "weight": "",
+          "popular": true,
           "available": true,
-          "image": ""
+          "image": "img/gamburger.jpg"
         },
         {
-          "name": "Chuchvara",
-          "desc": "Mol go'shtili kichik chuchvara, qaymoq bilan",
-          "price": 32000,
-          "emoji": "🥟",
-          "weight": "350 g",
-          "popular": false,
-          "available": true,
-          "image": ""
-        },
-        {
-          "name": "Burger klassik",
-          "desc": "Mol go'shti kotleti, cheddar, pomidor, bodring, maxsus sous",
+          "name": "Big burger",
+          "desc": "",
           "price": 42000,
           "emoji": "🍔",
-          "weight": "320 g",
-          "popular": false,
+          "weight": "2 ta kotlet",
+          "popular": true,
           "available": true,
-          "image": ""
+          "image": "img/big-burger.jpg"
         },
         {
-          "name": "Pitsa Margarita",
-          "desc": "Pomidor sousi, motsarella, rayhon",
-          "price": 65000,
-          "emoji": "🍕",
-          "weight": "30 sm",
+          "name": "Chizburger",
+          "desc": "",
+          "price": 33000,
+          "emoji": "🧀",
+          "weight": "",
           "popular": false,
           "available": true,
-          "image": ""
+          "image": "img/chizburger.jpg"
+        },
+        {
+          "name": "Chikenburger",
+          "desc": "",
+          "price": 28000,
+          "emoji": "🍗",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/chikenburger.jpg"
+        },
+        {
+          "name": "Chikenchiz",
+          "desc": "",
+          "price": 31000,
+          "emoji": "🍗",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/chikenchiz.jpg"
+        },
+        {
+          "name": "Big chikenchiz",
+          "desc": "",
+          "price": 40000,
+          "emoji": "🍗",
+          "weight": "2 ta kotlet",
+          "popular": false,
+          "available": true,
+          "image": "img/big-chikenchiz.jpg"
         }
       ]
     },
     {
-      "name": "Salatlar",
-      "icon": "🥗",
+      "name": "Lavash",
+      "icon": "🌯",
       "items": [
         {
-          "name": "Achchiq-chuchuk",
-          "desc": "Pomidor, piyoz, achchiq qalampir va rayhon",
-          "price": 15000,
-          "emoji": "🍅",
-          "weight": "250 g",
+          "name": "Lavash mega",
+          "desc": "",
+          "price": 40000,
+          "emoji": "🌯",
+          "weight": "",
           "popular": true,
           "available": true,
-          "image": ""
+          "image": "img/lavash.jpg"
         },
         {
-          "name": "Sezar tovuq bilan",
-          "desc": "Aysberg, grilda tovuq, parmezan, kruton, sezar sousi",
+          "name": "Lavash mega + pishloq",
+          "desc": "",
+          "price": 43000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/lavash.jpg"
+        },
+        {
+          "name": "Lavash big",
+          "desc": "",
+          "price": 37000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/lavash.jpg"
+        },
+        {
+          "name": "Lavash big + pishloq",
+          "desc": "",
+          "price": 40000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/lavash.jpg"
+        },
+        {
+          "name": "Lavash mini",
+          "desc": "",
+          "price": 33000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/lavash.jpg"
+        },
+        {
+          "name": "Lavash mini + pishloq",
+          "desc": "",
+          "price": 36000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/lavash.jpg"
+        },
+        {
+          "name": "Tandir lavash mega",
+          "desc": "",
+          "price": 41000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tandir-lavash.jpg"
+        },
+        {
+          "name": "Tandir lavash mega + pishloq",
+          "desc": "",
+          "price": 44000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tandir-lavash.jpg"
+        },
+        {
+          "name": "Tandir lavash big",
+          "desc": "",
           "price": 38000,
-          "emoji": "🥗",
-          "weight": "280 g",
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tandir-lavash.jpg"
+        },
+        {
+          "name": "Tandir lavash big + pishloq",
+          "desc": "",
+          "price": 41000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tandir-lavash.jpg"
+        },
+        {
+          "name": "Tandir lavash mini",
+          "desc": "",
+          "price": 34000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tandir-lavash.jpg"
+        },
+        {
+          "name": "Tandir lavash mini + pishloq",
+          "desc": "",
+          "price": 37000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tandir-lavash.jpg"
+        },
+        {
+          "name": "Tovuqli lavash big",
+          "desc": "",
+          "price": 32000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tovuqli-lavash.jpg"
+        },
+        {
+          "name": "Tovuqli lavash big + pishloq",
+          "desc": "",
+          "price": 35000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tovuqli-lavash.jpg"
+        },
+        {
+          "name": "Tovuqli lavash mini",
+          "desc": "",
+          "price": 29000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tovuqli-lavash.jpg"
+        },
+        {
+          "name": "Tovuqli lavash mini + pishloq",
+          "desc": "",
+          "price": 32000,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tovuqli-lavash.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Donar va kabob",
+      "icon": "🥙",
+      "items": [
+        {
+          "name": "Donar",
+          "desc": "",
+          "price": 33000,
+          "emoji": "🥙",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/donar.jpg"
+        },
+        {
+          "name": "Donar + pishloq",
+          "desc": "",
+          "price": 36000,
+          "emoji": "🥙",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/donar.jpg"
+        },
+        {
+          "name": "Donar big",
+          "desc": "",
+          "price": 36000,
+          "emoji": "🥙",
+          "weight": "",
           "popular": true,
           "available": true,
-          "image": ""
+          "image": "img/donar.jpg"
         },
         {
-          "name": "Grek salati",
-          "desc": "Pomidor, bodring, bolgar qalampiri, zaytun, feta pishlog'i",
-          "price": 34000,
-          "emoji": "🫒",
-          "weight": "270 g",
+          "name": "Donar big + pishloq",
+          "desc": "",
+          "price": 39000,
+          "emoji": "🥙",
+          "weight": "",
           "popular": false,
           "available": true,
-          "image": ""
+          "image": "img/donar.jpg"
         },
         {
-          "name": "Olivye",
-          "desc": "Klassik retsept: kartoshka, tuxum, bodring, kolbasa, mayonez",
-          "price": 25000,
-          "emoji": "🥔",
-          "weight": "250 g",
-          "popular": false,
+          "name": "Donar kabob",
+          "desc": "Go'sht, guruch, kartoshka fri, salat, sous va non",
+          "price": 47000,
+          "emoji": "🍱",
+          "weight": "",
+          "popular": true,
           "available": true,
-          "image": ""
+          "image": "img/donar-kabob.jpg"
         },
         {
-          "name": "Toshkent salati",
-          "desc": "Mol go'shti, turp, tuxum va qovurilgan piyoz",
-          "price": 30000,
+          "name": "Iskander kebab",
+          "desc": "",
+          "price": 48000,
           "emoji": "🥩",
-          "weight": "260 g",
+          "weight": "",
           "popular": false,
           "available": true,
-          "image": ""
+          "image": "img/iskander.jpg"
+        },
+        {
+          "name": "Sirli pide",
+          "desc": "",
+          "price": 45000,
+          "emoji": "🫓",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pide.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Hot-dog va sendvich",
+      "icon": "🌭",
+      "items": [
+        {
+          "name": "Hot-dog (Kanada)",
+          "desc": "",
+          "price": 15000,
+          "emoji": "🌭",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/hot-dog.jpg"
+        },
+        {
+          "name": "Chiz-dog (Kanada)",
+          "desc": "",
+          "price": 18000,
+          "emoji": "🌭",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/hot-dog-2.jpg"
+        },
+        {
+          "name": "Hot-dog Twix",
+          "desc": "",
+          "price": 18000,
+          "emoji": "🌭",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/hot-dog-2.jpg"
+        },
+        {
+          "name": "King hot-dog (Kanada)",
+          "desc": "",
+          "price": 21000,
+          "emoji": "🌭",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/hot-dog.jpg"
+        },
+        {
+          "name": "Mega hot-dog",
+          "desc": "",
+          "price": 28000,
+          "emoji": "🌭",
+          "weight": "",
+          "popular": true,
+          "available": true,
+          "image": "img/mega-hot-dog.jpg"
+        },
+        {
+          "name": "Haggi",
+          "desc": "",
+          "price": 40000,
+          "emoji": "🥖",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/haggi.jpg"
+        },
+        {
+          "name": "Klab sandwich (tovuqli)",
+          "desc": "",
+          "price": 38000,
+          "emoji": "🥪",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/klab-sandwich.jpg"
+        },
+        {
+          "name": "Klab sandwich (kolbasali)",
+          "desc": "",
+          "price": 35000,
+          "emoji": "🥪",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/klab-sandwich.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Pitsa",
+      "icon": "🍕",
+      "items": [
+        {
+          "name": "Pitsa Margarita",
+          "desc": "Katta pitsa: 95 000 so'm",
+          "price": 85000,
+          "emoji": "🍕",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pitsa.jpg"
+        },
+        {
+          "name": "Pitsa Go'shtli",
+          "desc": "Katta pitsa: 95 000 so'm",
+          "price": 85000,
+          "emoji": "🍕",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pitsa.jpg"
+        },
+        {
+          "name": "Pitsa 4 sezon",
+          "desc": "Katta pitsa: 95 000 so'm",
+          "price": 85000,
+          "emoji": "🍕",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pitsa.jpg"
+        },
+        {
+          "name": "Pitsa Pepperoni",
+          "desc": "Katta pitsa: 95 000 so'm",
+          "price": 85000,
+          "emoji": "🍕",
+          "weight": "",
+          "popular": true,
+          "available": true,
+          "image": "img/pitsa.jpg"
+        },
+        {
+          "name": "Pitsa Oxotnichya",
+          "desc": "Katta pitsa: 95 000 so'm",
+          "price": 85000,
+          "emoji": "🍕",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pitsa.jpg"
+        },
+        {
+          "name": "Pitsa Kentavr (qazili)",
+          "desc": "Katta pitsa: 95 000 so'm",
+          "price": 85000,
+          "emoji": "🍕",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pitsa.jpg"
+        },
+        {
+          "name": "Pitsa Kombinirovannaya",
+          "desc": "Katta pitsa: 95 000 so'm",
+          "price": 85000,
+          "emoji": "🍕",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pitsa.jpg"
+        },
+        {
+          "name": "Pitsa Tovuqli",
+          "desc": "Katta pitsa: 95 000 so'm",
+          "price": 88000,
+          "emoji": "🍕",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pitsa.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kartoshka va sous",
+      "icon": "🍟",
+      "items": [
+        {
+          "name": "Kartoshka fri",
+          "desc": "",
+          "price": 18000,
+          "emoji": "🍟",
+          "weight": "",
+          "popular": true,
+          "available": true,
+          "image": "img/fri.jpg"
+        },
+        {
+          "name": "Kartoshka po-derevenski",
+          "desc": "",
+          "price": 19000,
+          "emoji": "🥔",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/derevenski.jpg"
+        },
+        {
+          "name": "Sous",
+          "desc": "Mayonez, ketchup, sirli yoki chesnochniy",
+          "price": 4000,
+          "emoji": "🥫",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/sous.jpg"
         }
       ]
     },
@@ -164,127 +530,217 @@ window.MENU = {
       "icon": "🥤",
       "items": [
         {
-          "name": "Ko'k choy (choynak)",
-          "desc": "Klassik o'zbek ko'k choyi",
-          "price": 8000,
-          "emoji": "🍵",
-          "weight": "800 ml",
-          "popular": false,
-          "available": true,
-          "image": ""
-        },
-        {
-          "name": "Qora choy limon bilan",
-          "desc": "Limon va asal bilan",
+          "name": "Coca-Cola razliv",
+          "desc": "",
           "price": 10000,
-          "emoji": "🫖",
-          "weight": "800 ml",
-          "popular": false,
-          "available": true,
-          "image": ""
-        },
-        {
-          "name": "Kapuchino",
-          "desc": "Espresso va ko'pikli sut",
-          "price": 22000,
-          "emoji": "☕",
-          "weight": "300 ml",
-          "popular": true,
-          "available": true,
-          "image": ""
-        },
-        {
-          "name": "Limonad (uy)",
-          "desc": "Yangi limon, yalpiz va gazli suv",
-          "price": 20000,
-          "emoji": "🍋",
-          "weight": "500 ml",
-          "popular": true,
-          "available": true,
-          "image": ""
-        },
-        {
-          "name": "Apelsin fresh",
-          "desc": "Yangi siqilgan apelsin sharbati",
-          "price": 28000,
-          "emoji": "🍊",
-          "weight": "300 ml",
-          "popular": false,
-          "available": true,
-          "image": ""
-        },
-        {
-          "name": "Moxito (alkogolsiz)",
-          "desc": "Laym, yalpiz, shakar sharbati, soda",
-          "price": 25000,
-          "emoji": "🍹",
-          "weight": "400 ml",
-          "popular": false,
-          "available": true,
-          "image": ""
-        },
-        {
-          "name": "Coca-Cola",
-          "desc": "Shisha idishda",
-          "price": 12000,
           "emoji": "🥤",
-          "weight": "500 ml",
+          "weight": "stakan",
           "popular": false,
           "available": true,
-          "image": ""
+          "image": "img/cola.jpg"
         },
         {
-          "name": "Mineral suv",
-          "desc": "Gazli / gazsiz",
+          "name": "Coca-Cola / Pepsi 1,5 l",
+          "desc": "",
+          "price": 16000,
+          "emoji": "🥤",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/cola.jpg"
+        },
+        {
+          "name": "Coca-Cola / Pepsi 1 l",
+          "desc": "",
+          "price": 13000,
+          "emoji": "🥤",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/cola.jpg"
+        },
+        {
+          "name": "Coca-Cola / Pepsi 0,5 l",
+          "desc": "",
+          "price": 8000,
+          "emoji": "🥤",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/cola.jpg"
+        },
+        {
+          "name": "Coca-Cola / Pepsi 0,25 l",
+          "desc": "",
+          "price": 5000,
+          "emoji": "🥤",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/cola.jpg"
+        },
+        {
+          "name": "Suv 1,5 l",
+          "desc": "",
           "price": 7000,
           "emoji": "💧",
-          "weight": "500 ml",
+          "weight": "",
           "popular": false,
           "available": true,
-          "image": ""
+          "image": "img/suv.jpg"
+        },
+        {
+          "name": "Suv 1 l",
+          "desc": "",
+          "price": 6000,
+          "emoji": "💧",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/suv.jpg"
+        },
+        {
+          "name": "Suv 0,5 l",
+          "desc": "",
+          "price": 4000,
+          "emoji": "💧",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/suv.jpg"
+        },
+        {
+          "name": "Ice Tea 1 l",
+          "desc": "",
+          "price": 12000,
+          "emoji": "🧃",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/ice-tea.jpg"
+        },
+        {
+          "name": "Ice Tea 0,5 l",
+          "desc": "",
+          "price": 10000,
+          "emoji": "🧃",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/ice-tea.jpg"
+        },
+        {
+          "name": "Sok (kichik)",
+          "desc": "",
+          "price": 5000,
+          "emoji": "🧃",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/sok.jpg"
+        },
+        {
+          "name": "Sok (katta)",
+          "desc": "",
+          "price": 16000,
+          "emoji": "🧃",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/sok.jpg"
+        },
+        {
+          "name": "Choy",
+          "desc": "Katta: 5 000 so'm",
+          "price": 4000,
+          "emoji": "🍵",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/choy.jpg"
+        },
+        {
+          "name": "Choy limon bilan",
+          "desc": "Katta: 10 000 so'm",
+          "price": 7000,
+          "emoji": "🍋",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/choy-limon.jpg"
+        },
+        {
+          "name": "Kofe 3 v 1",
+          "desc": "Katta: 10 000 so'm",
+          "price": 8000,
+          "emoji": "☕",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/kofe.jpg"
         }
       ]
     },
     {
-      "name": "Shirinliklar",
-      "icon": "🍰",
+      "name": "Tandir somsa",
+      "icon": "🥟",
       "items": [
         {
-          "name": "Chizkeyk",
-          "desc": "Nyu-York chizkeyki, rezavor sousi bilan",
-          "price": 32000,
-          "emoji": "🍰",
-          "weight": "150 g",
+          "name": "Somsa qo'y go'shtli",
+          "desc": "",
+          "price": 14000,
+          "emoji": "🥟",
+          "weight": "",
           "popular": true,
           "available": true,
           "image": ""
         },
         {
-          "name": "Shokoladli fondan",
-          "desc": "Ichi oqib turuvchi shokolad keki, muzqaymoq bilan",
-          "price": 35000,
-          "emoji": "🍫",
-          "weight": "180 g",
+          "name": "Somsa achchiq go'shtli",
+          "desc": "",
+          "price": 14000,
+          "emoji": "🌶️",
+          "weight": "",
           "popular": false,
           "available": true,
           "image": ""
         },
         {
-          "name": "Muzqaymoq",
-          "desc": "3 shar: vanil, shokolad, qulupnay",
-          "price": 20000,
-          "emoji": "🍨",
-          "weight": "3 shar",
+          "name": "Somsa mol go'shtli",
+          "desc": "",
+          "price": 13000,
+          "emoji": "🥟",
+          "weight": "",
           "popular": false,
           "available": true,
           "image": ""
         },
         {
-          "name": "Paxlava",
-          "desc": "Yong'oq va asalli qatlamli shirinlik",
-          "price": 18000,
-          "emoji": "🥮",
-          "weight": "4 dona",
+          "name": "Somsa tovuq sirli",
+          "desc": "",
+          "price": 8000,
+          "emoji": "🥟",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": ""
+        },
+        {
+          "name": "Somsa kartoshka sirli",
+          "desc": "",
+          "price": 6000,
+          "emoji": "🥔",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": ""
+        },
+        {
+          "name": "Somsa mavsumiy",
+          "desc": "Qovoq yoki ko'k",
+          "price": 6000,
+          "emoji": "🎃",
+          "weight": "",
           "popular": false,
           "available": true,
           "image": ""

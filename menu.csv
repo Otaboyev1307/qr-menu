@@ -1,27 +1,70 @@
-Bo'lim,Belgi,Nomi,Tavsif,Narx,Hajmi,Emoji,Rasm,Ommabop,Bor
-Taomlar,🍲,Osh (to'y oshi),"Devzira guruch, qo'y go'shti, sariq sabzi, no'xat va bedana tuxumi",45000,400 g,🍛,,TRUE,TRUE
-Taomlar,🍲,Lag'mon,"Qo'lda cho'zilgan xamir, mol go'shti va sabzavotli sous",38000,450 g,🍜,,TRUE,TRUE
-Taomlar,🍲,Manti,"Qo'y go'shti va piyozli bug'da pishgan manti, qatiq bilan",35000,5 dona,🥟,,FALSE,TRUE
-Taomlar,🍲,Shashlik (qo'y),"Ko'mirda pishirilgan yumshoq qo'y go'shti, piyoz va ko'kat bilan",28000,1 six,🍢,,TRUE,TRUE
-Taomlar,🍲,Qozon kabob,"Qozonda qovurilgan go'sht va kartoshka, ziravorlar bilan",55000,500 g,🥘,,FALSE,FALSE
-Taomlar,🍲,Shurva,"Qo'y go'shtidan tayyorlangan quyuq sho'rva, sabzavotlar bilan",30000,400 ml,🍲,,FALSE,TRUE
-Taomlar,🍲,Chuchvara,"Mol go'shtili kichik chuchvara, qaymoq bilan",32000,350 g,🥟,,FALSE,TRUE
-Taomlar,🍲,Burger klassik,"Mol go'shti kotleti, cheddar, pomidor, bodring, maxsus sous",42000,320 g,🍔,,FALSE,TRUE
-Taomlar,🍲,Pitsa Margarita,"Pomidor sousi, motsarella, rayhon",65000,30 sm,🍕,,FALSE,TRUE
-Salatlar,🥗,Achchiq-chuchuk,"Pomidor, piyoz, achchiq qalampir va rayhon",15000,250 g,🍅,,TRUE,TRUE
-Salatlar,🥗,Sezar tovuq bilan,"Aysberg, grilda tovuq, parmezan, kruton, sezar sousi",38000,280 g,🥗,,TRUE,TRUE
-Salatlar,🥗,Grek salati,"Pomidor, bodring, bolgar qalampiri, zaytun, feta pishlog'i",34000,270 g,🫒,,FALSE,TRUE
-Salatlar,🥗,Olivye,"Klassik retsept: kartoshka, tuxum, bodring, kolbasa, mayonez",25000,250 g,🥔,,FALSE,TRUE
-Salatlar,🥗,Toshkent salati,"Mol go'shti, turp, tuxum va qovurilgan piyoz",30000,260 g,🥩,,FALSE,TRUE
-Ichimliklar,🥤,Ko'k choy (choynak),Klassik o'zbek ko'k choyi,8000,800 ml,🍵,,FALSE,TRUE
-Ichimliklar,🥤,Qora choy limon bilan,Limon va asal bilan,10000,800 ml,🫖,,FALSE,TRUE
-Ichimliklar,🥤,Kapuchino,Espresso va ko'pikli sut,22000,300 ml,☕,,TRUE,TRUE
-Ichimliklar,🥤,Limonad (uy),"Yangi limon, yalpiz va gazli suv",20000,500 ml,🍋,,TRUE,TRUE
-Ichimliklar,🥤,Apelsin fresh,Yangi siqilgan apelsin sharbati,28000,300 ml,🍊,,FALSE,TRUE
-Ichimliklar,🥤,Moxito (alkogolsiz),"Laym, yalpiz, shakar sharbati, soda",25000,400 ml,🍹,,FALSE,TRUE
-Ichimliklar,🥤,Coca-Cola,Shisha idishda,12000,500 ml,🥤,,FALSE,TRUE
-Ichimliklar,🥤,Mineral suv,Gazli / gazsiz,7000,500 ml,💧,,FALSE,TRUE
-Shirinliklar,🍰,Chizkeyk,"Nyu-York chizkeyki, rezavor sousi bilan",32000,150 g,🍰,,TRUE,TRUE
-Shirinliklar,🍰,Shokoladli fondan,"Ichi oqib turuvchi shokolad keki, muzqaymoq bilan",35000,180 g,🍫,,FALSE,TRUE
-Shirinliklar,🍰,Muzqaymoq,"3 shar: vanil, shokolad, qulupnay",20000,3 shar,🍨,,FALSE,TRUE
-Shirinliklar,🍰,Paxlava,Yong'oq va asalli qatlamli shirinlik,18000,4 dona,🥮,,FALSE,TRUE
+﻿Bo'lim,Belgi,Nomi,Tavsif,Narx,Hajmi,Emoji,Rasm,Ommabop,Bor
+Burgerlar,🍔,Gamburger,,30000,,🍔,img/gamburger.jpg,TRUE,TRUE
+Burgerlar,🍔,Big burger,,42000,2 ta kotlet,🍔,img/big-burger.jpg,TRUE,TRUE
+Burgerlar,🍔,Chizburger,,33000,,🧀,img/chizburger.jpg,FALSE,TRUE
+Burgerlar,🍔,Chikenburger,,28000,,🍗,img/chikenburger.jpg,FALSE,TRUE
+Burgerlar,🍔,Chikenchiz,,31000,,🍗,img/chikenchiz.jpg,FALSE,TRUE
+Burgerlar,🍔,Big chikenchiz,,40000,2 ta kotlet,🍗,img/big-chikenchiz.jpg,FALSE,TRUE
+Lavash,🌯,Lavash mega,,40000,,🌯,img/lavash.jpg,TRUE,TRUE
+Lavash,🌯,Lavash mega + pishloq,,43000,,🌯,img/lavash.jpg,FALSE,TRUE
+Lavash,🌯,Lavash big,,37000,,🌯,img/lavash.jpg,FALSE,TRUE
+Lavash,🌯,Lavash big + pishloq,,40000,,🌯,img/lavash.jpg,FALSE,TRUE
+Lavash,🌯,Lavash mini,,33000,,🌯,img/lavash.jpg,FALSE,TRUE
+Lavash,🌯,Lavash mini + pishloq,,36000,,🌯,img/lavash.jpg,FALSE,TRUE
+Lavash,🌯,Tandir lavash mega,,41000,,🌯,img/tandir-lavash.jpg,FALSE,TRUE
+Lavash,🌯,Tandir lavash mega + pishloq,,44000,,🌯,img/tandir-lavash.jpg,FALSE,TRUE
+Lavash,🌯,Tandir lavash big,,38000,,🌯,img/tandir-lavash.jpg,FALSE,TRUE
+Lavash,🌯,Tandir lavash big + pishloq,,41000,,🌯,img/tandir-lavash.jpg,FALSE,TRUE
+Lavash,🌯,Tandir lavash mini,,34000,,🌯,img/tandir-lavash.jpg,FALSE,TRUE
+Lavash,🌯,Tandir lavash mini + pishloq,,37000,,🌯,img/tandir-lavash.jpg,FALSE,TRUE
+Lavash,🌯,Tovuqli lavash big,,32000,,🌯,img/tovuqli-lavash.jpg,FALSE,TRUE
+Lavash,🌯,Tovuqli lavash big + pishloq,,35000,,🌯,img/tovuqli-lavash.jpg,FALSE,TRUE
+Lavash,🌯,Tovuqli lavash mini,,29000,,🌯,img/tovuqli-lavash.jpg,FALSE,TRUE
+Lavash,🌯,Tovuqli lavash mini + pishloq,,32000,,🌯,img/tovuqli-lavash.jpg,FALSE,TRUE
+Donar va kabob,🥙,Donar,,33000,,🥙,img/donar.jpg,FALSE,TRUE
+Donar va kabob,🥙,Donar + pishloq,,36000,,🥙,img/donar.jpg,FALSE,TRUE
+Donar va kabob,🥙,Donar big,,36000,,🥙,img/donar.jpg,TRUE,TRUE
+Donar va kabob,🥙,Donar big + pishloq,,39000,,🥙,img/donar.jpg,FALSE,TRUE
+Donar va kabob,🥙,Donar kabob,"Go'sht, guruch, kartoshka fri, salat, sous va non",47000,,🍱,img/donar-kabob.jpg,TRUE,TRUE
+Donar va kabob,🥙,Iskander kebab,,48000,,🥩,img/iskander.jpg,FALSE,TRUE
+Donar va kabob,🥙,Sirli pide,,45000,,🫓,img/pide.jpg,FALSE,TRUE
+Hot-dog va sendvich,🌭,Hot-dog (Kanada),,15000,,🌭,img/hot-dog.jpg,FALSE,TRUE
+Hot-dog va sendvich,🌭,Chiz-dog (Kanada),,18000,,🌭,img/hot-dog-2.jpg,FALSE,TRUE
+Hot-dog va sendvich,🌭,Hot-dog Twix,,18000,,🌭,img/hot-dog-2.jpg,FALSE,TRUE
+Hot-dog va sendvich,🌭,King hot-dog (Kanada),,21000,,🌭,img/hot-dog.jpg,FALSE,TRUE
+Hot-dog va sendvich,🌭,Mega hot-dog,,28000,,🌭,img/mega-hot-dog.jpg,TRUE,TRUE
+Hot-dog va sendvich,🌭,Haggi,,40000,,🥖,img/haggi.jpg,FALSE,TRUE
+Hot-dog va sendvich,🌭,Klab sandwich (tovuqli),,38000,,🥪,img/klab-sandwich.jpg,FALSE,TRUE
+Hot-dog va sendvich,🌭,Klab sandwich (kolbasali),,35000,,🥪,img/klab-sandwich.jpg,FALSE,TRUE
+Pitsa,🍕,Pitsa Margarita,Katta pitsa: 95 000 so'm,85000,,🍕,img/pitsa.jpg,FALSE,TRUE
+Pitsa,🍕,Pitsa Go'shtli,Katta pitsa: 95 000 so'm,85000,,🍕,img/pitsa.jpg,FALSE,TRUE
+Pitsa,🍕,Pitsa 4 sezon,Katta pitsa: 95 000 so'm,85000,,🍕,img/pitsa.jpg,FALSE,TRUE
+Pitsa,🍕,Pitsa Pepperoni,Katta pitsa: 95 000 so'm,85000,,🍕,img/pitsa.jpg,TRUE,TRUE
+Pitsa,🍕,Pitsa Oxotnichya,Katta pitsa: 95 000 so'm,85000,,🍕,img/pitsa.jpg,FALSE,TRUE
+Pitsa,🍕,Pitsa Kentavr (qazili),Katta pitsa: 95 000 so'm,85000,,🍕,img/pitsa.jpg,FALSE,TRUE
+Pitsa,🍕,Pitsa Kombinirovannaya,Katta pitsa: 95 000 so'm,85000,,🍕,img/pitsa.jpg,FALSE,TRUE
+Pitsa,🍕,Pitsa Tovuqli,Katta pitsa: 95 000 so'm,88000,,🍕,img/pitsa.jpg,FALSE,TRUE
+Kartoshka va sous,🍟,Kartoshka fri,,18000,,🍟,img/fri.jpg,TRUE,TRUE
+Kartoshka va sous,🍟,Kartoshka po-derevenski,,19000,,🥔,img/derevenski.jpg,FALSE,TRUE
+Kartoshka va sous,🍟,Sous,"Mayonez, ketchup, sirli yoki chesnochniy",4000,,🥫,img/sous.jpg,FALSE,TRUE
+Ichimliklar,🥤,Coca-Cola razliv,,10000,stakan,🥤,img/cola.jpg,FALSE,TRUE
+Ichimliklar,🥤,"Coca-Cola / Pepsi 1,5 l",,16000,,🥤,img/cola.jpg,FALSE,TRUE
+Ichimliklar,🥤,Coca-Cola / Pepsi 1 l,,13000,,🥤,img/cola.jpg,FALSE,TRUE
+Ichimliklar,🥤,"Coca-Cola / Pepsi 0,5 l",,8000,,🥤,img/cola.jpg,FALSE,TRUE
+Ichimliklar,🥤,"Coca-Cola / Pepsi 0,25 l",,5000,,🥤,img/cola.jpg,FALSE,TRUE
+Ichimliklar,🥤,"Suv 1,5 l",,7000,,💧,img/suv.jpg,FALSE,TRUE
+Ichimliklar,🥤,Suv 1 l,,6000,,💧,img/suv.jpg,FALSE,TRUE
+Ichimliklar,🥤,"Suv 0,5 l",,4000,,💧,img/suv.jpg,FALSE,TRUE
+Ichimliklar,🥤,Ice Tea 1 l,,12000,,🧃,img/ice-tea.jpg,FALSE,TRUE
+Ichimliklar,🥤,"Ice Tea 0,5 l",,10000,,🧃,img/ice-tea.jpg,FALSE,TRUE
+Ichimliklar,🥤,Sok (kichik),,5000,,🧃,img/sok.jpg,FALSE,TRUE
+Ichimliklar,🥤,Sok (katta),,16000,,🧃,img/sok.jpg,FALSE,TRUE
+Ichimliklar,🥤,Choy,Katta: 5 000 so'm,4000,,🍵,img/choy.jpg,FALSE,TRUE
+Ichimliklar,🥤,Choy limon bilan,Katta: 10 000 so'm,7000,,🍋,img/choy-limon.jpg,FALSE,TRUE
+Ichimliklar,🥤,Kofe 3 v 1,Katta: 10 000 so'm,8000,,☕,img/kofe.jpg,FALSE,TRUE
+Tandir somsa,🥟,Somsa qo'y go'shtli,,14000,,🥟,,TRUE,TRUE
+Tandir somsa,🥟,Somsa achchiq go'shtli,,14000,,🌶️,,FALSE,TRUE
+Tandir somsa,🥟,Somsa mol go'shtli,,13000,,🥟,,FALSE,TRUE
+Tandir somsa,🥟,Somsa tovuq sirli,,8000,,🥟,,FALSE,TRUE
+Tandir somsa,🥟,Somsa kartoshka sirli,,6000,,🥔,,FALSE,TRUE
+Tandir somsa,🥟,Somsa mavsumiy,Qovoq yoki ko'k,6000,,🎃,,FALSE,TRUE
