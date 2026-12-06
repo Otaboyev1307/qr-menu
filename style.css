@@ -347,3 +347,9 @@ body { padding-bottom: 30px; }
 .price { color: var(--ink); font-family: Oswald, "Arial Narrow", sans-serif; font-weight: 700; font-size: 19px; }
 .badge { background: var(--accent); color: #fff; }
 .foot-note { color: var(--accent); font-weight: 700; }
+
+.price s.old { color: var(--ink-2); font-weight: 500; font-size: .78em; margin-right: 2px; }
+.service-note { color: var(--ink-2); font-weight: 600; font-size: 12px; }
+p.service-note { margin: 10px 0 0; }
+body.no-anim .card { animation: none; }
+.detail-visual img { object-fit: contain; }

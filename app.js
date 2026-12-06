@@ -13,10 +13,12 @@
   $('#tagline').textContent = M.cafe.tagline || '';
   const pills = [];
   if (table) pills.push(`<div class="table-pill"><span class="dot"></span> Stol №${esc(table)}</div>`);
+  if (M.cafe.service) pills.push(`<div class="table-pill">🧾 Xizmat haqi ${esc(M.cafe.service)}%</div>`);
   if (M.cafe.wifi) pills.push(`<div class="table-pill">📶 Wi-Fi: ${esc(M.cafe.wifi)}</div>`);
   if (M.cafe.phone) pills.push(`<a class="table-pill" href="tel:${esc(M.cafe.phone.replace(/\s/g, ''))}">📞 ${esc(M.cafe.phone)}</a>`);
   $('#pills').innerHTML = pills.join('');
-  $('#footNote').innerHTML = `${esc(M.cafe.name || '')} · ${esc(M.cafe.note || 'Buyurtma berish uchun ofitsiantni chaqiring 🙋')}`;
+  $('#footNote').innerHTML = `${esc(M.cafe.name || '')} · ${esc(M.cafe.note || 'Buyurtma berish uchun ofitsiantni chaqiring 🙋')}`
+    + (M.cafe.service ? `<br><span class="service-note">Narxlarga ofitsiant xizmati uchun ${esc(M.cafe.service)}% qo'shiladi</span>` : '');
 
   // ---- menyu
   let query = '';
@@ -37,7 +39,7 @@
         <h3 class="name">${esc(i.name)}</h3>
         ${i.weight ? `<span class="weight">${esc(i.weight)}</span>` : ''}
         <p class="desc">${esc(i.desc)}</p>
-        <div class="foot"><span class="price">${price(i.price)} <small>so'm</small></span></div>
+        <div class="foot"><span class="price">${i.oldPrice ? `<s class="old">${price(i.oldPrice)}</s> ` : ''}${price(i.price)} <small>so'm</small></span></div>
       </div>
     </article>`;
   }
@@ -85,9 +87,10 @@
       ${i.weight ? `<div class="weight">${esc(i.weight)}</div>` : ''}
       <p class="detail-desc">${esc(i.desc)}</p>
       <div class="detail-foot">
-        <span class="price">${price(i.price)} <small>so'm</small></span>
+        <span class="price">${i.oldPrice ? `<s class="old">${price(i.oldPrice)}</s> ` : ''}${price(i.price)} <small>so'm</small></span>
         ${i.available === false ? '<span class="detail-off">Hozir mavjud emas</span>' : (i.popular ? '<span class="detail-pop">🔥 Ommabop</span>' : '')}
-      </div>`;
+      </div>
+      ${M.cafe.service ? `<p class="service-note">+ ${esc(M.cafe.service)}% ofitsiant xizmati</p>` : ''}`;
     $('#backdrop').hidden = false;
     $('#sheet').classList.add('open');
     $('#sheet').setAttribute('aria-hidden', 'false');
@@ -118,7 +121,8 @@
 
   // ---- Google Sheets: menyu jadvaldan olinadi (data.js — zaxira)
   // Ustunlar: Bo'lim | Belgi | Nomi | Tavsif | Narx | Hajmi | Emoji | Rasm | Ommabop | Bor
-  const CACHE_KEY = 'qr_menu_sheet_cache';
+  const CACHE_KEY = 'beback_menu_cache_v2';
+  let lastSheet = '';
 
   function parseCSV(text) {
     const rows = []; let row = [], cell = '', q = false;
@@ -151,6 +155,7 @@
       cat: col("Bo'lim", 'Bolim', 'Kategoriya'), icon: col('Belgi', 'Ikon'), name: col('Nomi', 'Taom'),
       desc: col('Tavsif'), price: col('Narx', 'Narxi'), weight: col('Hajmi', "Og'irligi"),
       emoji: col('Emoji'), image: col('Rasm'), popular: col('Ommabop'), available: col('Bor', 'Mavjud'),
+      old: col('Eski narx', 'Eskinarx'),
     };
     if (C.name < 0 || C.price < 0) return null;
     const get = (r, k) => (C[k] >= 0 ? (r[C[k]] || '').trim() : '');
@@ -165,6 +170,7 @@
       c.items.push({
         name, desc: get(r, 'desc'),
         price: parseInt(get(r, 'price').replace(/\D/g, ''), 10) || 0,
+        oldPrice: parseInt(get(r, 'old').replace(/\D/g, ''), 10) || 0,
         weight: get(r, 'weight'), emoji: get(r, 'emoji') || '🍽️', image: get(r, 'image'),
         popular: yes(get(r, 'popular')),
         available: C.available < 0 ? true : yes(get(r, 'available')),
@@ -175,7 +181,8 @@
 
   function useCategories(cats) {
     M.categories = cats;
-    render();
+    document.body.classList.add('no-anim');
+    const y = scrollY; render(); scrollTo(0, y);
     if (document.querySelector('#sheet.open')) closeSheet();
   }
 
@@ -186,6 +193,8 @@
       const r = await fetch(`${M.sheet}${sep}_=${Date.now()}`, { cache: 'no-store' });
       if (!r.ok) throw new Error(r.status);
       const text = await r.text();
+      if (text === lastSheet) return;   // o'zgarmagan — qayta chizmaymiz
+      lastSheet = text;
       const cats = sheetToCategories(text);
       if (!cats) throw new Error('jadval bo\'sh');
       try { localStorage.setItem(CACHE_KEY, text); } catch {}
@@ -197,7 +206,7 @@
 
   // oldingi safar yuklangan jadval bo'lsa — darhol shuni ko'rsatamiz
   if (M.sheet) {
-    try { const c = sheetToCategories(localStorage.getItem(CACHE_KEY) || ''); if (c) M.categories = c; } catch {}
+    try { lastSheet = localStorage.getItem(CACHE_KEY) || ''; const c = sheetToCategories(lastSheet); if (c) M.categories = c; } catch {}
   }
   render();
   loadSheet();
