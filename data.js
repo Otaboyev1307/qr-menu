@@ -651,7 +651,7 @@ window.MENU = {
           "image": "img/cola.jpg"
         },
         {
-          "name": "Coca-Cola 1,5 l",
+          "name": "Coca-Cola 1,5 L",
           "desc": "",
           "price": 16000,
           "oldPrice": 0,
@@ -662,7 +662,7 @@ window.MENU = {
           "image": "img/cola-1l.jpg"
         },
         {
-          "name": "Coca-Cola 1 l",
+          "name": "Coca-Cola 1 L",
           "desc": "",
           "price": 13000,
           "oldPrice": 0,
@@ -673,7 +673,7 @@ window.MENU = {
           "image": "img/cola-1l.jpg"
         },
         {
-          "name": "Coca-Cola 0,5 l",
+          "name": "Coca-Cola 0,5 L",
           "desc": "",
           "price": 8000,
           "oldPrice": 0,
@@ -684,7 +684,7 @@ window.MENU = {
           "image": "img/cola-05.jpg"
         },
         {
-          "name": "Coca-Cola 0,25 l",
+          "name": "Coca-Cola 0,25 L",
           "desc": "",
           "price": 5000,
           "oldPrice": 0,
@@ -695,7 +695,7 @@ window.MENU = {
           "image": "img/cola-05.jpg"
         },
         {
-          "name": "Pepsi 1,5 l",
+          "name": "Pepsi 1,5 L",
           "desc": "",
           "price": 16000,
           "oldPrice": 0,
@@ -706,7 +706,7 @@ window.MENU = {
           "image": "img/pepsi.jpg"
         },
         {
-          "name": "Pepsi 1 l",
+          "name": "Pepsi 1 L",
           "desc": "",
           "price": 13000,
           "oldPrice": 0,
@@ -717,7 +717,7 @@ window.MENU = {
           "image": "img/pepsi.jpg"
         },
         {
-          "name": "Pepsi 0,5 l",
+          "name": "Pepsi 0,5 L",
           "desc": "",
           "price": 8000,
           "oldPrice": 0,
@@ -728,7 +728,7 @@ window.MENU = {
           "image": "img/pepsi.jpg"
         },
         {
-          "name": "Pepsi 0,25 l",
+          "name": "Pepsi 0,25 L",
           "desc": "",
           "price": 5000,
           "oldPrice": 0,
@@ -739,7 +739,7 @@ window.MENU = {
           "image": "img/pepsi.jpg"
         },
         {
-          "name": "Suv 1,5 l",
+          "name": "Suv 1,5 L",
           "desc": "",
           "price": 7000,
           "oldPrice": 0,
@@ -750,7 +750,7 @@ window.MENU = {
           "image": "img/suv.jpg"
         },
         {
-          "name": "Suv 1 l",
+          "name": "Suv 1 L",
           "desc": "",
           "price": 6000,
           "oldPrice": 0,
@@ -761,7 +761,7 @@ window.MENU = {
           "image": "img/suv.jpg"
         },
         {
-          "name": "Suv 0,5 l",
+          "name": "Suv 0,5 L",
           "desc": "",
           "price": 4000,
           "oldPrice": 0,
@@ -772,7 +772,7 @@ window.MENU = {
           "image": "img/suv.jpg"
         },
         {
-          "name": "Ice Tea 1 l",
+          "name": "Ice Tea 1 L",
           "desc": "",
           "price": 12000,
           "oldPrice": 0,
@@ -783,7 +783,7 @@ window.MENU = {
           "image": "img/ice-tea.jpg"
         },
         {
-          "name": "Ice Tea 0,5 l",
+          "name": "Ice Tea 0,5 L",
           "desc": "",
           "price": 10000,
           "oldPrice": 0,
