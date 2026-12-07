@@ -53,7 +53,7 @@
         .filter(({ i }) => !q || i.name.toLowerCase().includes(q) || (i.desc || '').toLowerCase().includes(q))
         .sort((a, b) => (b.i.available !== false) - (a.i.available !== false));
       if (!list.length) return '';
-      return `<section class="section" id="cat-${ci}" data-cat="${ci}">
+      return `<section class="section${/aksiya/i.test(c.name) ? ' promo' : ''}" id="cat-${ci}" data-cat="${ci}">
         <h2 class="section-title">${esc(c.icon)} ${esc(c.name)} <small>${list.length} ta</small></h2>
         <div class="grid">${list.map(({ i, ii }, idx) => card(i, ci, ii, idx)).join('')}</div>
       </section>`;

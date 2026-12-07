@@ -4,9 +4,9 @@ window.MENU = {
     "name": "BE BACK",
     "logo": "logo.png",
     "tagline": "Fast food",
-    "note": "Yetkazib berish xizmati: 95 198 17 17",
+    "note": "Yetkazib berish xizmati: 95 194 17 17",
     "service": 15,
-    "phone": "+998 95 198 17 17",
+    "phone": "+998 95 194 17 17",
     "wifi": ""
   },
   "categories": [
@@ -84,7 +84,7 @@ window.MENU = {
           "weight": "",
           "popular": true,
           "available": true,
-          "image": "img/gamburger.jpg"
+          "image": "img/gamburger.webp"
         },
         {
           "name": "Big burger",
@@ -95,7 +95,7 @@ window.MENU = {
           "weight": "2 ta kotlet",
           "popular": true,
           "available": true,
-          "image": "img/big-burger.jpg"
+          "image": "img/big-burger.webp"
         },
         {
           "name": "Chizburger",
@@ -106,7 +106,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/chizburger.jpg"
+          "image": "img/chizburger.webp"
         },
         {
           "name": "Chikenburger",
@@ -117,7 +117,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/chikenburger.jpg"
+          "image": "img/chikenburger.webp"
         },
         {
           "name": "Chikenchiz",
@@ -128,7 +128,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/chikenchiz.jpg"
+          "image": "img/chikenchiz.webp"
         },
         {
           "name": "Big chikenchiz",
@@ -139,7 +139,7 @@ window.MENU = {
           "weight": "2 ta kotlet",
           "popular": false,
           "available": true,
-          "image": "img/big-chikenchiz.jpg"
+          "image": "img/big-chikenchiz.webp"
         }
       ]
     },
@@ -156,7 +156,7 @@ window.MENU = {
           "weight": "",
           "popular": true,
           "available": true,
-          "image": "img/lavash.jpg"
+          "image": "img/lavash.webp"
         },
         {
           "name": "Lavash mega + pishloq",
@@ -167,7 +167,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/lavash.jpg"
+          "image": "img/lavash.webp"
         },
         {
           "name": "Lavash big",
@@ -178,7 +178,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/lavash.jpg"
+          "image": "img/lavash.webp"
         },
         {
           "name": "Lavash big + pishloq",
@@ -189,7 +189,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/lavash.jpg"
+          "image": "img/lavash.webp"
         },
         {
           "name": "Lavash mini",
@@ -200,7 +200,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/lavash.jpg"
+          "image": "img/lavash.webp"
         },
         {
           "name": "Lavash mini + pishloq",
@@ -211,7 +211,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/lavash.jpg"
+          "image": "img/lavash.webp"
         },
         {
           "name": "Tandir lavash mega",
@@ -222,7 +222,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/tandir-lavash.jpg"
+          "image": "img/tandir-lavash.webp"
         },
         {
           "name": "Tandir lavash mega + pishloq",
@@ -233,7 +233,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/tandir-lavash.jpg"
+          "image": "img/tandir-lavash.webp"
         },
         {
           "name": "Tandir lavash big",
@@ -244,7 +244,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/tandir-lavash.jpg"
+          "image": "img/tandir-lavash.webp"
         },
         {
           "name": "Tandir lavash big + pishloq",
@@ -255,7 +255,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/tandir-lavash.jpg"
+          "image": "img/tandir-lavash.webp"
         },
         {
           "name": "Tandir lavash mini",
@@ -266,7 +266,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/tandir-lavash.jpg"
+          "image": "img/tandir-lavash.webp"
         },
         {
           "name": "Tandir lavash mini + pishloq",
@@ -277,7 +277,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/tandir-lavash.jpg"
+          "image": "img/tandir-lavash.webp"
         },
         {
           "name": "Tovuqli lavash big",
@@ -288,7 +288,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/tovuqli-lavash.jpg"
+          "image": "img/tovuqli-lavash.webp"
         },
         {
           "name": "Tovuqli lavash big + pishloq",
@@ -299,7 +299,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/tovuqli-lavash.jpg"
+          "image": "img/tovuqli-lavash.webp"
         },
         {
           "name": "Tovuqli lavash mini",
@@ -310,7 +310,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/tovuqli-lavash.jpg"
+          "image": "img/tovuqli-lavash.webp"
         },
         {
           "name": "Tovuqli lavash mini + pishloq",
@@ -321,7 +321,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/tovuqli-lavash.jpg"
+          "image": "img/tovuqli-lavash.webp"
         }
       ]
     },
@@ -338,7 +338,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/donar.jpg"
+          "image": "img/donar.webp"
         },
         {
           "name": "Donar + pishloq",
@@ -349,7 +349,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/donar.jpg"
+          "image": "img/donar-pishloq.webp"
         },
         {
           "name": "Donar big",
@@ -360,7 +360,7 @@ window.MENU = {
           "weight": "",
           "popular": true,
           "available": true,
-          "image": "img/donar.jpg"
+          "image": "img/donar.webp"
         },
         {
           "name": "Donar big + pishloq",
@@ -371,7 +371,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/donar.jpg"
+          "image": "img/donar-pishloq.webp"
         },
         {
           "name": "Donar kabob",
@@ -382,7 +382,7 @@ window.MENU = {
           "weight": "",
           "popular": true,
           "available": true,
-          "image": "img/donar-kabob.jpg"
+          "image": "img/donar-kabob.webp"
         },
         {
           "name": "Iskander kebab",
@@ -393,7 +393,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/iskander.jpg"
+          "image": "img/iskander.webp"
         },
         {
           "name": "Sirli pide",
@@ -404,7 +404,295 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/pide.jpg"
+          "image": "img/pide.webp"
+        },
+        {
+          "name": "Sirli pide asal bilan",
+          "desc": "",
+          "price": 55000,
+          "oldPrice": 0,
+          "emoji": "🍯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pide-asal.webp"
+        }
+      ]
+    },
+    {
+      "name": "Grill va kabob",
+      "icon": "🍢",
+      "items": [
+        {
+          "name": "Adana / Urfa kabob",
+          "desc": "Guruch, kartoshka fri va salat bilan",
+          "price": 45000,
+          "oldPrice": 0,
+          "emoji": "🍢",
+          "weight": "",
+          "popular": true,
+          "available": true,
+          "image": "img/adana.webp"
+        },
+        {
+          "name": "Sirli Beyti",
+          "desc": "Pishloqli beyti kabob, guruch va salat bilan",
+          "price": 50000,
+          "oldPrice": 0,
+          "emoji": "🧀",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/sirli-beyti.webp"
+        },
+        {
+          "name": "Sarma Beyti",
+          "desc": "Lavashga o'ralgan beyti kabob, sous bilan",
+          "price": 50000,
+          "oldPrice": 0,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/sarma-beyti.webp"
+        },
+        {
+          "name": "Go'shtli kotlet",
+          "desc": "Grilda pishgan kotletlar, guruch, kartoshka fri va salat",
+          "price": 55000,
+          "oldPrice": 0,
+          "emoji": "🥩",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/kotlet-goshtli.webp"
+        },
+        {
+          "name": "Tovuq kotleti",
+          "desc": "Grilda pishgan tovuq kotletlari, guruch va salat",
+          "price": 45000,
+          "oldPrice": 0,
+          "emoji": "🍗",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/kotlet-tovuq.webp"
+        },
+        {
+          "name": "Qo'y pirzolasi",
+          "desc": "Qo'y go'shtidan pirzola, guruch va salat bilan",
+          "price": 90000,
+          "oldPrice": 0,
+          "emoji": "🍖",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pirzola-qoy.webp"
+        },
+        {
+          "name": "Tovuq pirzolasi",
+          "desc": "Guruch, kartoshka fri va salat bilan",
+          "price": 45000,
+          "oldPrice": 0,
+          "emoji": "🍗",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pirzola-tovuq.webp"
+        },
+        {
+          "name": "Tovuq chop-shish",
+          "desc": "Tovuq shashlik, guruch, kartoshka fri va salat",
+          "price": 50000,
+          "oldPrice": 0,
+          "emoji": "🍢",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/chop-shish.webp"
+        },
+        {
+          "name": "Tovuq qanotchalari",
+          "desc": "Grilda pishgan qanotchalar, kartoshka fri va salat",
+          "price": 40000,
+          "oldPrice": 0,
+          "emoji": "🍗",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/qanotcha.webp"
+        }
+      ]
+    },
+    {
+      "name": "Assorti",
+      "icon": "🍖",
+      "items": [
+        {
+          "name": "Assorti Be Back",
+          "desc": "Katta kompaniya uchun: turli kabob, pirzola, tovuq, kartoshka fri va sous",
+          "price": 300000,
+          "oldPrice": 0,
+          "emoji": "🍖",
+          "weight": "",
+          "popular": true,
+          "available": true,
+          "image": "img/assorti-beback.webp"
+        },
+        {
+          "name": "Tovuqli assorti Be Back",
+          "desc": "Katta kompaniya uchun tovuq assorti, kartoshka fri va sous",
+          "price": 270000,
+          "oldPrice": 0,
+          "emoji": "🍗",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/assorti-tovuq-beback.webp"
+        },
+        {
+          "name": "Miks",
+          "desc": "Kabob, tovuq, guruch, kartoshka fri va salat",
+          "price": 75000,
+          "oldPrice": 0,
+          "emoji": "🍖",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/miks.webp"
+        },
+        {
+          "name": "Tovuq-go'shtli assorti",
+          "desc": "Tovuq va go'sht, guruch, kartoshka fri va salat",
+          "price": 75000,
+          "oldPrice": 0,
+          "emoji": "🍖",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/assorti-tovuq-gosht.webp"
+        },
+        {
+          "name": "Tovuqli assorti",
+          "desc": "Grilda pishgan tovuq, kartoshka fri va salat",
+          "price": 50000,
+          "oldPrice": 0,
+          "emoji": "🍗",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/assorti-tovuq.webp"
+        }
+      ]
+    },
+    {
+      "name": "Issiq taomlar",
+      "icon": "🍲",
+      "items": [
+        {
+          "name": "Qo'ziqorinli tovuq",
+          "desc": "Guruch, kartoshka fri va salat bilan",
+          "price": 60000,
+          "oldPrice": 0,
+          "emoji": "🍄",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tovuq-qoziqorin.webp"
+        },
+        {
+          "name": "Qo'ziqorinli buzoq go'shti",
+          "desc": "Guruch, kartoshka fri va salat bilan",
+          "price": 85000,
+          "oldPrice": 0,
+          "emoji": "🍄",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/buzoq-qoziqorin.webp"
+        },
+        {
+          "name": "Go'shtli sote",
+          "desc": "Sabzavotli go'sht, issiq tovada",
+          "price": 75000,
+          "oldPrice": 0,
+          "emoji": "🍲",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/sote.webp"
+        },
+        {
+          "name": "Xitoycha go'sht",
+          "desc": "Guruch, kartoshka fri va salat bilan",
+          "price": 75000,
+          "oldPrice": 0,
+          "emoji": "🥢",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/xitoycha.webp"
+        }
+      ]
+    },
+    {
+      "name": "Salatlar",
+      "icon": "🥗",
+      "items": [
+        {
+          "name": "Mujskoy kapriz",
+          "desc": "",
+          "price": 30000,
+          "oldPrice": 0,
+          "emoji": "🥗",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/s-kapriz.webp"
+        },
+        {
+          "name": "Olivye",
+          "desc": "",
+          "price": 20000,
+          "oldPrice": 0,
+          "emoji": "🥗",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/s-olivye.webp"
+        },
+        {
+          "name": "Grecheskiy",
+          "desc": "",
+          "price": 30000,
+          "oldPrice": 0,
+          "emoji": "🥗",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/s-grecheskiy.webp"
+        },
+        {
+          "name": "Sezar",
+          "desc": "",
+          "price": 30000,
+          "oldPrice": 0,
+          "emoji": "🥗",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/s-sezar.webp"
+        },
+        {
+          "name": "Svejiy",
+          "desc": "Pomidor, bodring, zaytun",
+          "price": 15000,
+          "oldPrice": 0,
+          "emoji": "🍅",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/s-svejiy.webp"
         }
       ]
     },
@@ -421,7 +709,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/hot-dog.jpg"
+          "image": "img/hot-dog.webp"
         },
         {
           "name": "Chiz-dog (Kanada)",
@@ -432,7 +720,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/hot-dog-2.jpg"
+          "image": "img/chiz-dog.webp"
         },
         {
           "name": "Hot-dog Twix",
@@ -443,7 +731,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/hot-dog-2.jpg"
+          "image": "img/hot-dog-twix.webp"
         },
         {
           "name": "King hot-dog (Kanada)",
@@ -454,7 +742,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/hot-dog.jpg"
+          "image": "img/hot-dog.webp"
         },
         {
           "name": "Mega hot-dog",
@@ -465,7 +753,7 @@ window.MENU = {
           "weight": "",
           "popular": true,
           "available": true,
-          "image": "img/mega-hot-dog.jpg"
+          "image": "img/mega-hot-dog.webp"
         },
         {
           "name": "Haggi",
@@ -476,7 +764,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/haggi.jpg"
+          "image": "img/haggi.webp"
         },
         {
           "name": "Klab sandwich (tovuqli)",
@@ -648,7 +936,7 @@ window.MENU = {
           "weight": "stakan",
           "popular": false,
           "available": true,
-          "image": "img/cola.jpg"
+          "image": "img/cola-razliv.webp"
         },
         {
           "name": "Coca-Cola 1,5 L",
@@ -813,7 +1101,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/choy.jpg"
+          "image": "img/choy.webp"
         },
         {
           "name": "Choy limon bilan",
@@ -824,7 +1112,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/choy-limon.jpg"
+          "image": "img/choy-limon.webp"
         },
         {
           "name": "Kofe 3 v 1",
@@ -835,7 +1123,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/kofe.jpg"
+          "image": "img/kofe.webp"
         }
       ]
     },
