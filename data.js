@@ -684,17 +684,6 @@ window.MENU = {
           "image": "img/cola-05.jpg"
         },
         {
-          "name": "Coca-Cola 0,25 L",
-          "desc": "",
-          "price": 5000,
-          "oldPrice": 0,
-          "emoji": "🥤",
-          "weight": "",
-          "popular": false,
-          "available": true,
-          "image": "img/cola-05.jpg"
-        },
-        {
           "name": "Pepsi 1,5 L",
           "desc": "",
           "price": 16000,
