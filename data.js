@@ -1124,7 +1124,7 @@ window.MENU = {
     },
     {
       "name": "Tandir somsa",
-      "icon": "🥟",
+      "icon": "img/ic-somsa.png",
       "items": [
         {
           "name": "Somsa qo'y go'shtli",

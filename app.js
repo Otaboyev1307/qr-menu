@@ -21,6 +21,7 @@
     + (M.cafe.service ? `<br><span class="service-note">Narxlarga ofitsiant xizmati uchun ${esc(M.cafe.service)}% qo'shiladi</span>` : '');
 
   // ---- menyu
+  const icon = s => /\.(png|webp|jpe?g|svg)$/i.test(s || '') ? `<img class="cat-ic" src="${esc(s)}" alt="">` : esc(s);
   let query = '';
   const visual = (i, ci, cls = 'visual') => {
     const c = ci < 4 ? `c${ci}` : '';
@@ -47,14 +48,14 @@
   function render() {
     const q = query.trim().toLowerCase();
     $('#tabs').innerHTML = M.categories.map((c, ci) =>
-      `<button class="tab" data-tab="${ci}">${esc(c.icon)} ${esc(c.name)} <span class="count">${c.items.length}</span></button>`).join('');
+      `<button class="tab" data-tab="${ci}">${icon(c.icon)} ${esc(c.name)} <span class="count">${c.items.length}</span></button>`).join('');
     const html = M.categories.map((c, ci) => {
       const list = c.items.map((i, ii) => ({ i, ii }))
         .filter(({ i }) => !q || i.name.toLowerCase().includes(q) || (i.desc || '').toLowerCase().includes(q))
         .sort((a, b) => (b.i.available !== false) - (a.i.available !== false));
       if (!list.length) return '';
       return `<section class="section${/aksiya/i.test(c.name) ? ' promo' : ''}" id="cat-${ci}" data-cat="${ci}">
-        <h2 class="section-title">${esc(c.icon)} ${esc(c.name)} <small>${list.length} ta</small></h2>
+        <h2 class="section-title">${icon(c.icon)} ${esc(c.name)} <small>${list.length} ta</small></h2>
         <div class="grid">${list.map(({ i, ii }, idx) => card(i, ci, ii, idx)).join('')}</div>
       </section>`;
     }).join('');

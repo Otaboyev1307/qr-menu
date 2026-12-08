@@ -417,3 +417,7 @@ body.no-anim .card { animation: none; }
 }
 .foot-note .service-note { color: rgba(255,255,255,.85); font-family: Manrope, sans-serif; font-size: 12.5px; }
 body { padding-bottom: 0; }
+
+/* bo'lim belgisi rasm bo'lsa */
+.cat-ic { width: 1.35em; height: 1.35em; object-fit: contain; vertical-align: -0.32em; display: inline-block; }
+.section-title .cat-ic { width: 1.25em; height: 1.25em; }
