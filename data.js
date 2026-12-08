@@ -869,7 +869,7 @@ window.MENU = {
       ]
     },
     {
-      "name": "Kartoshka fri",
+      "name": "Kartoshka fri va souslar",
       "icon": "🍟",
       "items": [
         {
@@ -1135,7 +1135,7 @@ window.MENU = {
           "weight": "",
           "popular": true,
           "available": true,
-          "image": ""
+          "image": "img/somsa-qoy.webp"
         },
         {
           "name": "Somsa achchiq go'shtli",
