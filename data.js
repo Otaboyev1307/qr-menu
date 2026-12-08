@@ -1085,7 +1085,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/sok.jpg"
+          "image": "img/sok-dena.webp"
         },
         {
           "name": "Choy",
@@ -1107,7 +1107,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/choy-limon.webp"
+          "image": "img/choy-limon-stakan.webp"
         },
         {
           "name": "Kofe 3 v 1",
@@ -1146,7 +1146,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": ""
+          "image": "img/somsa-achchiq.jpg"
         },
         {
           "name": "Somsa mol go'shtli",
@@ -1157,7 +1157,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": ""
+          "image": "img/somsa-mol.jpg"
         },
         {
           "name": "Somsa tovuq sirli",
@@ -1168,7 +1168,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": ""
+          "image": "img/somsa-tovuq.jpg"
         },
         {
           "name": "Somsa kartoshka sirli",
@@ -1179,7 +1179,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": ""
+          "image": "img/somsa-kartoshka.jpg"
         },
         {
           "name": "Somsa mavsumiy",
