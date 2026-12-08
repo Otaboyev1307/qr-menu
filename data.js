@@ -72,6 +72,45 @@ window.MENU = {
       ]
     },
     {
+      "name": "Sendvich",
+      "icon": "🥪",
+      "items": [
+        {
+          "name": "Haggi",
+          "desc": "",
+          "price": 40000,
+          "oldPrice": 0,
+          "emoji": "🥖",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/haggi.webp"
+        },
+        {
+          "name": "Klab sandwich (tovuqli)",
+          "desc": "",
+          "price": 38000,
+          "oldPrice": 0,
+          "emoji": "🥪",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/klab-sandwich.jpg"
+        },
+        {
+          "name": "Klab sandwich (kolbasali)",
+          "desc": "",
+          "price": 35000,
+          "oldPrice": 0,
+          "emoji": "🥪",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/klab-sandwich.jpg"
+        }
+      ]
+    },
+    {
       "name": "Burgerlar",
       "icon": "🍔",
       "items": [
@@ -420,7 +459,7 @@ window.MENU = {
       ]
     },
     {
-      "name": "Grill va kabob",
+      "name": "Mangal kabob",
       "icon": "🍢",
       "items": [
         {
@@ -525,7 +564,7 @@ window.MENU = {
       ]
     },
     {
-      "name": "Assorti",
+      "name": "Assorti mangal",
       "icon": "🍖",
       "items": [
         {
@@ -586,7 +625,7 @@ window.MENU = {
       ]
     },
     {
-      "name": "Issiq taomlar",
+      "name": "Issiq turk taomlar",
       "icon": "🍲",
       "items": [
         {
@@ -697,7 +736,7 @@ window.MENU = {
       ]
     },
     {
-      "name": "Hot-dog va sendvich",
+      "name": "Hot-dog",
       "icon": "🌭",
       "items": [
         {
@@ -754,39 +793,6 @@ window.MENU = {
           "popular": true,
           "available": true,
           "image": "img/mega-hot-dog.webp"
-        },
-        {
-          "name": "Haggi",
-          "desc": "",
-          "price": 40000,
-          "oldPrice": 0,
-          "emoji": "🥖",
-          "weight": "",
-          "popular": false,
-          "available": true,
-          "image": "img/haggi.webp"
-        },
-        {
-          "name": "Klab sandwich (tovuqli)",
-          "desc": "",
-          "price": 38000,
-          "oldPrice": 0,
-          "emoji": "🥪",
-          "weight": "",
-          "popular": false,
-          "available": true,
-          "image": "img/klab-sandwich.jpg"
-        },
-        {
-          "name": "Klab sandwich (kolbasali)",
-          "desc": "",
-          "price": 35000,
-          "oldPrice": 0,
-          "emoji": "🥪",
-          "weight": "",
-          "popular": false,
-          "available": true,
-          "image": "img/klab-sandwich.jpg"
         }
       ]
     },
@@ -839,28 +845,6 @@ window.MENU = {
           "image": "img/pitsa-pepperoni.jpg"
         },
         {
-          "name": "Pitsa Oxotnichya",
-          "desc": "Katta pitsa: 95 000 so'm",
-          "price": 85000,
-          "oldPrice": 0,
-          "emoji": "🍕",
-          "weight": "",
-          "popular": false,
-          "available": true,
-          "image": "img/pitsa-oxotnichya.jpg"
-        },
-        {
-          "name": "Pitsa Kentavr (qazili)",
-          "desc": "Katta pitsa: 95 000 so'm",
-          "price": 85000,
-          "oldPrice": 0,
-          "emoji": "🍕",
-          "weight": "",
-          "popular": false,
-          "available": true,
-          "image": "img/pitsa.jpg"
-        },
-        {
           "name": "Pitsa Kombinirovannaya",
           "desc": "Katta pitsa: 95 000 so'm",
           "price": 85000,
@@ -885,7 +869,7 @@ window.MENU = {
       ]
     },
     {
-      "name": "Kartoshka va sous",
+      "name": "Kartoshka fri",
       "icon": "🍟",
       "items": [
         {
@@ -1035,7 +1019,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/suv.jpg"
+          "image": "img/suv-family.webp"
         },
         {
           "name": "Suv 1 L",
@@ -1046,7 +1030,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/suv.jpg"
+          "image": "img/suv-family.webp"
         },
         {
           "name": "Suv 0,5 L",
@@ -1057,7 +1041,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/suv.jpg"
+          "image": "img/suv-family.webp"
         },
         {
           "name": "Ice Tea 1 L",
