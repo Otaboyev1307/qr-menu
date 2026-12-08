@@ -803,7 +803,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/pitsa.jpg"
+          "image": "img/pitsa-margarita.jpg"
         },
         {
           "name": "Pitsa Go'shtli",
@@ -814,7 +814,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/pitsa.jpg"
+          "image": "img/pitsa-goshtli.jpg"
         },
         {
           "name": "Pitsa 4 sezon",
@@ -825,7 +825,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/pitsa.jpg"
+          "image": "img/pitsa-4sezon.jpg"
         },
         {
           "name": "Pitsa Pepperoni",
@@ -836,7 +836,7 @@ window.MENU = {
           "weight": "",
           "popular": true,
           "available": true,
-          "image": "img/pitsa.jpg"
+          "image": "img/pitsa-pepperoni.jpg"
         },
         {
           "name": "Pitsa Oxotnichya",
@@ -847,7 +847,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/pitsa.jpg"
+          "image": "img/pitsa-oxotnichya.jpg"
         },
         {
           "name": "Pitsa Kentavr (qazili)",
@@ -869,7 +869,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/pitsa.jpg"
+          "image": "img/pitsa-kombinirovannaya.jpg"
         },
         {
           "name": "Pitsa Tovuqli",
@@ -880,7 +880,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/pitsa.jpg"
+          "image": "img/pitsa-tovuqli.jpg"
         }
       ]
     },
