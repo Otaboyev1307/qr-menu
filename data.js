@@ -5,7 +5,7 @@ window.MENU = {
     "logo": "logo.png",
     "tagline": "Fast food",
     "note": "Yetkazib berish xizmati: 95 194 17 17",
-    "service": 15,
+    "service": 10,
     "phone": "+998 95 194 17 17",
     "wifi": ""
   },
