@@ -972,6 +972,17 @@ window.MENU = {
           "image": "img/cola-05.jpg"
         },
         {
+          "name": "Coca-Cola shisha 0,25 L",
+          "desc": "Shisha butilkada",
+          "price": 6000,
+          "oldPrice": 0,
+          "emoji": "🥤",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/cola-shisha.webp"
+        },
+        {
           "name": "Pepsi 1,5 L",
           "desc": "",
           "price": 16000,
