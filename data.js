@@ -78,7 +78,7 @@ window.MENU = {
         {
           "name": "Haggi",
           "desc": "",
-          "price": 40000,
+          "price": 42000,
           "oldPrice": 0,
           "emoji": "🥖",
           "weight": "",
@@ -89,7 +89,7 @@ window.MENU = {
         {
           "name": "Klab sandwich (tovuqli)",
           "desc": "",
-          "price": 38000,
+          "price": 40000,
           "oldPrice": 0,
           "emoji": "🥪",
           "weight": "",
@@ -117,7 +117,7 @@ window.MENU = {
         {
           "name": "Gamburger",
           "desc": "",
-          "price": 30000,
+          "price": 32000,
           "oldPrice": 0,
           "emoji": "🍔",
           "weight": "",
@@ -139,7 +139,7 @@ window.MENU = {
         {
           "name": "Chizburger",
           "desc": "",
-          "price": 33000,
+          "price": 35000,
           "oldPrice": 0,
           "emoji": "🧀",
           "weight": "",
@@ -189,7 +189,7 @@ window.MENU = {
         {
           "name": "Lavash mega",
           "desc": "",
-          "price": 40000,
+          "price": 42000,
           "oldPrice": 0,
           "emoji": "🌯",
           "weight": "",
@@ -200,7 +200,7 @@ window.MENU = {
         {
           "name": "Lavash mega + pishloq",
           "desc": "",
-          "price": 43000,
+          "price": 45000,
           "oldPrice": 0,
           "emoji": "🌯",
           "weight": "",
@@ -211,7 +211,7 @@ window.MENU = {
         {
           "name": "Lavash big",
           "desc": "",
-          "price": 37000,
+          "price": 38000,
           "oldPrice": 0,
           "emoji": "🌯",
           "weight": "",
@@ -222,7 +222,7 @@ window.MENU = {
         {
           "name": "Lavash big + pishloq",
           "desc": "",
-          "price": 40000,
+          "price": 41000,
           "oldPrice": 0,
           "emoji": "🌯",
           "weight": "",
@@ -233,7 +233,7 @@ window.MENU = {
         {
           "name": "Lavash mini",
           "desc": "",
-          "price": 33000,
+          "price": 35000,
           "oldPrice": 0,
           "emoji": "🌯",
           "weight": "",
@@ -244,7 +244,7 @@ window.MENU = {
         {
           "name": "Lavash mini + pishloq",
           "desc": "",
-          "price": 36000,
+          "price": 38000,
           "oldPrice": 0,
           "emoji": "🌯",
           "weight": "",
@@ -255,7 +255,7 @@ window.MENU = {
         {
           "name": "Tandir lavash mega",
           "desc": "",
-          "price": 41000,
+          "price": 43000,
           "oldPrice": 0,
           "emoji": "🌯",
           "weight": "",
@@ -266,7 +266,7 @@ window.MENU = {
         {
           "name": "Tandir lavash mega + pishloq",
           "desc": "",
-          "price": 44000,
+          "price": 46000,
           "oldPrice": 0,
           "emoji": "🌯",
           "weight": "",
@@ -277,7 +277,7 @@ window.MENU = {
         {
           "name": "Tandir lavash big",
           "desc": "",
-          "price": 38000,
+          "price": 39000,
           "oldPrice": 0,
           "emoji": "🌯",
           "weight": "",
@@ -288,7 +288,7 @@ window.MENU = {
         {
           "name": "Tandir lavash big + pishloq",
           "desc": "",
-          "price": 41000,
+          "price": 42000,
           "oldPrice": 0,
           "emoji": "🌯",
           "weight": "",
@@ -299,7 +299,7 @@ window.MENU = {
         {
           "name": "Tandir lavash mini",
           "desc": "",
-          "price": 34000,
+          "price": 36000,
           "oldPrice": 0,
           "emoji": "🌯",
           "weight": "",
@@ -310,13 +310,35 @@ window.MENU = {
         {
           "name": "Tandir lavash mini + pishloq",
           "desc": "",
-          "price": 37000,
+          "price": 39000,
           "oldPrice": 0,
           "emoji": "🌯",
           "weight": "",
           "popular": false,
           "available": true,
           "image": "img/tandir-lavash.webp"
+        },
+        {
+          "name": "Tovuqli lavash mega",
+          "desc": "",
+          "price": 35000,
+          "oldPrice": 0,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tovuqli-lavash.webp"
+        },
+        {
+          "name": "Tovuqli lavash mega + pishloq",
+          "desc": "",
+          "price": 38000,
+          "oldPrice": 0,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/tovuqli-lavash.webp"
         },
         {
           "name": "Tovuqli lavash big",
@@ -371,7 +393,7 @@ window.MENU = {
         {
           "name": "Donar",
           "desc": "",
-          "price": 33000,
+          "price": 35000,
           "oldPrice": 0,
           "emoji": "🥙",
           "weight": "",
@@ -382,7 +404,7 @@ window.MENU = {
         {
           "name": "Donar + pishloq",
           "desc": "",
-          "price": 36000,
+          "price": 38000,
           "oldPrice": 0,
           "emoji": "🥙",
           "weight": "",
@@ -393,7 +415,7 @@ window.MENU = {
         {
           "name": "Donar big",
           "desc": "",
-          "price": 36000,
+          "price": 38000,
           "oldPrice": 0,
           "emoji": "🥙",
           "weight": "",
@@ -404,7 +426,7 @@ window.MENU = {
         {
           "name": "Donar big + pishloq",
           "desc": "",
-          "price": 39000,
+          "price": 41000,
           "oldPrice": 0,
           "emoji": "🥙",
           "weight": "",
@@ -415,7 +437,7 @@ window.MENU = {
         {
           "name": "Donar kabob",
           "desc": "Go'sht, guruch, kartoshka fri, salat, sous va non",
-          "price": 47000,
+          "price": 55000,
           "oldPrice": 0,
           "emoji": "🍱",
           "weight": "",
@@ -426,35 +448,74 @@ window.MENU = {
         {
           "name": "Iskander kebab",
           "desc": "",
-          "price": 48000,
+          "price": 55000,
           "oldPrice": 0,
           "emoji": "🥩",
           "weight": "",
           "popular": false,
           "available": true,
           "image": "img/iskander.webp"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Hot-dog",
+      "icon": "🌭",
+      "items": [
         {
-          "name": "Sirli pide",
+          "name": "Hot-dog (Kanada)",
           "desc": "",
-          "price": 45000,
+          "price": 15000,
           "oldPrice": 0,
-          "emoji": "🫓",
+          "emoji": "🌭",
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/pide.webp"
+          "image": "img/hot-dog.webp"
         },
         {
-          "name": "Sirli pide asal bilan",
+          "name": "Chiz-dog (Kanada)",
           "desc": "",
-          "price": 55000,
+          "price": 18000,
           "oldPrice": 0,
-          "emoji": "🍯",
+          "emoji": "🌭",
           "weight": "",
           "popular": false,
           "available": true,
-          "image": "img/pide-asal.webp"
+          "image": "img/chiz-dog.webp"
+        },
+        {
+          "name": "Hot-dog Twix",
+          "desc": "",
+          "price": 18000,
+          "oldPrice": 0,
+          "emoji": "🌭",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/hot-dog-twix.webp"
+        },
+        {
+          "name": "King hot-dog (Kanada)",
+          "desc": "",
+          "price": 21000,
+          "oldPrice": 0,
+          "emoji": "🌭",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/hot-dog.webp"
+        },
+        {
+          "name": "Mega hot-dog",
+          "desc": "",
+          "price": 28000,
+          "oldPrice": 0,
+          "emoji": "🌭",
+          "weight": "",
+          "popular": true,
+          "available": true,
+          "image": "img/mega-hot-dog.webp"
         }
       ]
     },
@@ -472,28 +533,6 @@ window.MENU = {
           "popular": true,
           "available": true,
           "image": "img/adana.webp"
-        },
-        {
-          "name": "Sirli Beyti",
-          "desc": "Pishloqli beyti kabob, guruch va salat bilan",
-          "price": 50000,
-          "oldPrice": 0,
-          "emoji": "🧀",
-          "weight": "",
-          "popular": false,
-          "available": true,
-          "image": "img/sirli-beyti.webp"
-        },
-        {
-          "name": "Sarma Beyti",
-          "desc": "Lavashga o'ralgan beyti kabob, sous bilan",
-          "price": 50000,
-          "oldPrice": 0,
-          "emoji": "🌯",
-          "weight": "",
-          "popular": false,
-          "available": true,
-          "image": "img/sarma-beyti.webp"
         },
         {
           "name": "Go'shtli kotlet",
@@ -671,6 +710,28 @@ window.MENU = {
           "popular": false,
           "available": true,
           "image": "img/xitoycha.webp"
+        },
+        {
+          "name": "Sirli Beyti",
+          "desc": "Pishloqli beyti kabob, guruch va salat bilan",
+          "price": 50000,
+          "oldPrice": 0,
+          "emoji": "🧀",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/sirli-beyti.webp"
+        },
+        {
+          "name": "Sarma Beyti",
+          "desc": "Lavashga o'ralgan beyti kabob, sous bilan",
+          "price": 50000,
+          "oldPrice": 0,
+          "emoji": "🌯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/sarma-beyti.webp"
         }
       ]
     },
@@ -736,67 +797,6 @@ window.MENU = {
       ]
     },
     {
-      "name": "Hot-dog",
-      "icon": "🌭",
-      "items": [
-        {
-          "name": "Hot-dog (Kanada)",
-          "desc": "",
-          "price": 15000,
-          "oldPrice": 0,
-          "emoji": "🌭",
-          "weight": "",
-          "popular": false,
-          "available": true,
-          "image": "img/hot-dog.webp"
-        },
-        {
-          "name": "Chiz-dog (Kanada)",
-          "desc": "",
-          "price": 18000,
-          "oldPrice": 0,
-          "emoji": "🌭",
-          "weight": "",
-          "popular": false,
-          "available": true,
-          "image": "img/chiz-dog.webp"
-        },
-        {
-          "name": "Hot-dog Twix",
-          "desc": "",
-          "price": 18000,
-          "oldPrice": 0,
-          "emoji": "🌭",
-          "weight": "",
-          "popular": false,
-          "available": true,
-          "image": "img/hot-dog-twix.webp"
-        },
-        {
-          "name": "King hot-dog (Kanada)",
-          "desc": "",
-          "price": 21000,
-          "oldPrice": 0,
-          "emoji": "🌭",
-          "weight": "",
-          "popular": false,
-          "available": true,
-          "image": "img/hot-dog.webp"
-        },
-        {
-          "name": "Mega hot-dog",
-          "desc": "",
-          "price": 28000,
-          "oldPrice": 0,
-          "emoji": "🌭",
-          "weight": "",
-          "popular": true,
-          "available": true,
-          "image": "img/mega-hot-dog.webp"
-        }
-      ]
-    },
-    {
       "name": "Pitsa",
       "icon": "🍕",
       "items": [
@@ -813,8 +813,8 @@ window.MENU = {
         },
         {
           "name": "Pitsa Go'shtli",
-          "desc": "Katta pitsa: 95 000 so'm",
-          "price": 85000,
+          "desc": "Katta pitsa: 100 000 so'm",
+          "price": 90000,
           "oldPrice": 0,
           "emoji": "🍕",
           "weight": "",
@@ -865,6 +865,28 @@ window.MENU = {
           "popular": false,
           "available": true,
           "image": "img/pitsa-tovuqli.jpg"
+        },
+        {
+          "name": "Sirli pide",
+          "desc": "",
+          "price": 45000,
+          "oldPrice": 0,
+          "emoji": "🫓",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pide.webp"
+        },
+        {
+          "name": "Sirli pide asal bilan",
+          "desc": "",
+          "price": 55000,
+          "oldPrice": 0,
+          "emoji": "🍯",
+          "weight": "",
+          "popular": false,
+          "available": true,
+          "image": "img/pide-asal.webp"
         }
       ]
     },
@@ -925,7 +947,7 @@ window.MENU = {
         {
           "name": "Coca-Cola 1,5 L",
           "desc": "",
-          "price": 16000,
+          "price": 18000,
           "oldPrice": 0,
           "emoji": "🥤",
           "weight": "",
@@ -936,7 +958,7 @@ window.MENU = {
         {
           "name": "Coca-Cola 1 L",
           "desc": "",
-          "price": 13000,
+          "price": 14000,
           "oldPrice": 0,
           "emoji": "🥤",
           "weight": "",
@@ -947,7 +969,7 @@ window.MENU = {
         {
           "name": "Coca-Cola 0,5 L",
           "desc": "",
-          "price": 8000,
+          "price": 12000,
           "oldPrice": 0,
           "emoji": "🥤",
           "weight": "",
@@ -969,7 +991,7 @@ window.MENU = {
         {
           "name": "Pepsi 1,5 L",
           "desc": "",
-          "price": 16000,
+          "price": 18000,
           "oldPrice": 0,
           "emoji": "🥤",
           "weight": "",
@@ -980,7 +1002,7 @@ window.MENU = {
         {
           "name": "Pepsi 1 L",
           "desc": "",
-          "price": 13000,
+          "price": 14000,
           "oldPrice": 0,
           "emoji": "🥤",
           "weight": "",
@@ -991,7 +1013,7 @@ window.MENU = {
         {
           "name": "Pepsi 0,5 L",
           "desc": "",
-          "price": 8000,
+          "price": 12000,
           "oldPrice": 0,
           "emoji": "🥤",
           "weight": "",
@@ -1013,7 +1035,7 @@ window.MENU = {
         {
           "name": "Suv 1,5 L",
           "desc": "",
-          "price": 7000,
+          "price": 6000,
           "oldPrice": 0,
           "emoji": "💧",
           "weight": "",
@@ -1024,7 +1046,7 @@ window.MENU = {
         {
           "name": "Suv 1 L",
           "desc": "",
-          "price": 6000,
+          "price": 5000,
           "oldPrice": 0,
           "emoji": "💧",
           "weight": "",
@@ -1057,7 +1079,7 @@ window.MENU = {
         {
           "name": "Ice Tea 0,5 L",
           "desc": "",
-          "price": 10000,
+          "price": 8000,
           "oldPrice": 0,
           "emoji": "🧃",
           "weight": "",
@@ -1079,7 +1101,7 @@ window.MENU = {
         {
           "name": "Sok (katta)",
           "desc": "",
-          "price": 16000,
+          "price": 18000,
           "oldPrice": 0,
           "emoji": "🧃",
           "weight": "",
@@ -1100,8 +1122,8 @@ window.MENU = {
         },
         {
           "name": "Choy limon bilan",
-          "desc": "Katta: 10 000 so'm",
-          "price": 7000,
+          "desc": "Katta: 7 000 so'm",
+          "price": 5000,
           "oldPrice": 0,
           "emoji": "🍋",
           "weight": "",
@@ -1127,15 +1149,15 @@ window.MENU = {
       "icon": "img/ic-somsa.png",
       "items": [
         {
-          "name": "Somsa qo'y go'shtli",
+          "name": "Somsa mol go'shtli",
           "desc": "",
-          "price": 14000,
+          "price": 13000,
           "oldPrice": 0,
           "emoji": "🥟",
           "weight": "",
-          "popular": true,
+          "popular": false,
           "available": true,
-          "image": "img/somsa-qoy.webp"
+          "image": "img/somsa-mol.jpg"
         },
         {
           "name": "Somsa achchiq go'shtli",
@@ -1149,15 +1171,15 @@ window.MENU = {
           "image": "img/somsa-achchiq.jpg"
         },
         {
-          "name": "Somsa mol go'shtli",
+          "name": "Somsa qo'y go'shtli",
           "desc": "",
-          "price": 13000,
+          "price": 14000,
           "oldPrice": 0,
           "emoji": "🥟",
           "weight": "",
-          "popular": false,
+          "popular": true,
           "available": true,
-          "image": "img/somsa-mol.jpg"
+          "image": "img/somsa-qoy.webp"
         },
         {
           "name": "Somsa tovuq sirli",
