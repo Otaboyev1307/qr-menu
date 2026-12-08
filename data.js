@@ -1190,7 +1190,7 @@ window.MENU = {
           "weight": "",
           "popular": false,
           "available": true,
-          "image": ""
+          "image": "img/somsa-mavsumiy.webp"
         }
       ]
     }
